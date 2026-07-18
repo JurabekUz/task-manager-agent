@@ -1,5 +1,7 @@
 {
-  "policy": "owner_only",
+  "policy": "allowlist",
   "allowed_users": [],
-  "allowed_chats": []
+  "allowed_chats": [
+    -1003840020145
+  ]
 }

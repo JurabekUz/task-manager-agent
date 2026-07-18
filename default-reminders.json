@@ -3,21 +3,21 @@
     {
       "name": "morning-standup",
       "cron": "0 10 * * 1-6",
-      "chat": "group",
+      "chat": -1003840020145,
       "enabled": true,
       "text": "Kun boshlandi! Guruhga salom bering, a'zolarni teg qilib, bugungi Trello tasklarni e'lon qiling va hammaga omad tilang."
     },
     {
       "name": "hourly-task-check",
       "cron": "0 11-22 * * 1-6",
-      "chat": "group",
+      "chat": -1003840020145,
       "enabled": true,
       "text": "Har soatlik tekshiruv: Trello va guruhni tekshiring. Jim o'tirganlar bo'lsa vazifasi holatini so'rang."
     },
     {
       "name": "daily-summary-and-reprimand",
       "cron": "30 23 * * 1-6",
-      "chat": "group",
+      "chat": -1003840020145,
       "enabled": true,
       "text": "Kunlik xulosa: Trello va guruh yozishmalarini tahlil qiling. Kim aktiv bo'ldi, kim jim yotdi - hisobot bering. Vazifasini qilmagan yoki hisobot bermaganlarga (shu jumladan rahbarlarga ham) qattiq dakki bering. Buni mashhur iqtiboslar yoki biznes qoidalar orqali tushuntiring."
     }

@@ -27,19 +27,6 @@
       "enabled": true
     },
     {
-      "name": "mcp-gitlab",
-      "command": "npx",
-      "args": ["-y", "@zereight/mcp-gitlab"],
-      "env": {
-        "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_TOKEN}",
-        "GITLAB_API_URL": "${GITLAB_URL}/api/v4"
-      },
-      "allowed_tools": [
-        "mcp__mcp-gitlab"
-      ],
-      "enabled": false
-    },
-    {
       "name": "mcp-atlassian",
       "type": "http",
       "url": "https://mcp.atlassian.com/v1/mcp",
