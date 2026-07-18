@@ -24,7 +24,7 @@
       "allowed_tools": [
         "mcp__github"
       ],
-      "enabled": false
+      "enabled": true
     },
     {
       "name": "mcp-gitlab",
@@ -47,6 +47,19 @@
         "mcp__mcp-atlassian"
       ],
       "enabled": false
+    },
+    {
+      "name": "trello",
+      "command": "npx",
+      "args": ["-y", "mcp-trello"],
+      "env": {
+        "TRELLO_API_KEY": "${TRELLO_API_KEY}",
+        "TRELLO_API_TOKEN": "${TRELLO_API_TOKEN}"
+      },
+      "allowed_tools": [
+        "mcp__trello"
+      ],
+      "enabled": true
     }
   ]
 }
