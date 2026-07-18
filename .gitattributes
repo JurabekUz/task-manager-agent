@@ -1,0 +1,8 @@
+# Memory files are append-mostly notes edited both by the bot (on the
+# server) and by hand (locally). On conflict, keep both sides' lines
+# instead of emitting conflict markers.
+memories/**/*.md merge=union
+
+# project.md is append-mostly too (instruction_append on the server,
+# hand edits locally). Same deal: keep both sides on conflict.
+prompts/project.md merge=union
